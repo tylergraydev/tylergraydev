@@ -25,6 +25,7 @@ I build tools that make developers' lives easier. Currently focused on creating 
 
 - **Gaming** - Deep into open-world RPGs, grinding World of Warcraft raids, hunting in Destiny 2, and dropping into CoD matches
 - **LEGO Addict** - I buy sets faster than I can build them. My backlog is real, but the collection keeps growing
+- **Marvel Comics Fan** - Huge fan of Marvel comics! Currently working on a really cool comics-related project that I'm excited to release soon
 
 ### ☕ Support My Work
 
