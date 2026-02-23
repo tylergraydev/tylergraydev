@@ -10,6 +10,8 @@ I build tools that make developers' lives easier. Currently focused on creating 
 
 **[Claude Limitline](https://github.com/tylergraydev/claude-limitline)** - A statusline for Claude Code showing real-time usage limits and weekly tracking. Built with TypeScript.
 
+**[Fury](https://github.com/tylergraydev/fury)** - A cross-platform desktop app for orchestrating AI coding agents. Manage repos, workspaces, and AI conversations in one place. Built with Tauri 2, React, TypeScript, and Rust.
+
 ### 💻 Tech Stack
 
 ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white)
